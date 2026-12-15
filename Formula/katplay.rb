@@ -1,28 +1,28 @@
 class Katplay < Formula
   desc "PlayStation Remote Play in your terminal"
   homepage "https://github.com/h4ks-com/katplay"
-  version "0.1.0"
+  version "0.1.2"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/h4ks-com/katplay/releases/download/v0.1.0/katplay-aarch64-apple-darwin.tar.gz"
-      sha256 "05956645b2d468f30bcba654a774c141de76741c6ac8072d5063e7128f9b5ba8"
+      url "https://github.com/h4ks-com/katplay/releases/download/v0.1.2/katplay-aarch64-apple-darwin.tar.gz"
+      sha256 "3cf35030dcc13f6a68c3ce1973dd1b8c2be696b63f213218c3df6b39580db35a"
     end
     on_intel do
-      url "https://github.com/h4ks-com/katplay/releases/download/v0.1.0/katplay-x86_64-apple-darwin.tar.gz"
-      sha256 "df4b3a94af1d946dbc48373ee21f2a9a3798260924d42d14647c39496a01aa29"
+      url "https://github.com/h4ks-com/katplay/releases/download/v0.1.2/katplay-x86_64-apple-darwin.tar.gz"
+      sha256 "c7bcf59cd09cff117669f63f34016d3abd485c3e595d4362d6558d6959d75926"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/h4ks-com/katplay/releases/download/v0.1.0/katplay-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4b525e300bf9057c68ebdbdec71c6e603b2c0b769889c5a86acc9775c25de3ea"
+      url "https://github.com/h4ks-com/katplay/releases/download/v0.1.2/katplay-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1f0460b91bb6442cafd9ad8b5f0607fa8ef322365659d8206decfc70046f6a82"
     end
     on_intel do
-      url "https://github.com/h4ks-com/katplay/releases/download/v0.1.0/katplay-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "77724dd54364d87dd1183f5a49e6a09010139ab198b5e0a0b1f9b8ef01215cac"
+      url "https://github.com/h4ks-com/katplay/releases/download/v0.1.2/katplay-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "bd2c4d54171e57a3bb3201956af0146cdff5be969d94fae7b831eb1d897cc537"
     end
   end
 
